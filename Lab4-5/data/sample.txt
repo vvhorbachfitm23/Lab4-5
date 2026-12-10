@@ -1,0 +1,1 @@
+Тестовий файл для ЛР 4-5. AES encryption lab.

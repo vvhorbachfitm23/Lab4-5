@@ -1,0 +1,12 @@
+ITERATIONS = 600_000      # PBKDF2-HMAC-SHA256 (рекомендація OWASP 2023+)
+AES_KEY_BYTES = 32        # AES-256
+HMAC_KEY_BYTES = 32
+NONCE_BYTES_GCM = 12      # 96 біт — рекомендовано NIST SP 800-38D
+IV_BYTES_CBC = 16
+CHUNK_SIZE = 1024 * 1024
+MAGIC = b'ALAB'
+VERSION = 2
+LOG_PATH = 'logs/aes.jsonl'
+KEYSTORE_PATH = 'keystore.json'
+MAX_KEY_USES = 100_000    # після цього ключ треба ротувати
+MIN_PASSWORD_LEN = 8
